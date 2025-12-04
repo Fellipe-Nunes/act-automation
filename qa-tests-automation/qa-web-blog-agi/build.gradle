@@ -1,0 +1,25 @@
+plugins {
+    id 'java'
+}
+
+group = 'br.com.agi'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // JUnit Jupiter (módulo agregador)
+    testImplementation 'org.junit.jupiter:junit-jupiter:6.1.0-M1'
+
+    // Selenium WebDriver
+    testImplementation 'org.seleniumhq.selenium:selenium-java:4.38.0'
+
+    // WebDriverManager para gerenciar drivers automaticamente
+    testImplementation 'io.github.bonigarcia:webdrivermanager:6.3.3'
+}
+
+test {
+    useJUnitPlatform()
+}

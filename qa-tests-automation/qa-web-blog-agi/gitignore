@@ -1,0 +1,53 @@
+############################
+# Java / Gradle
+############################
+
+# Compilados
+*.class
+*.jar
+*.war
+*.ear
+
+# Diretórios de build do Gradle
+/.gradle/
+/build/
+
+# Relatórios de teste (podem ser gerados de novo)
+**/reports/
+**/test-results/
+
+############################
+# IDEs
+############################
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+/out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+############################
+# SO / Arquivos temporários
+############################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Outros
+*.log
+*.tmp
+*.swp
+*.swo
